@@ -1,0 +1,16 @@
+Z:\DualSenseAPI\DualSenseAPI\bin\Debug\DualSenseAPI.dll
+Z:\DualSenseAPI\DualSenseAPI\bin\Debug\DualSenseAPI.pdb
+Z:\DualSenseAPI\DualSenseAPI\bin\Debug\Device.Net.dll
+Z:\DualSenseAPI\DualSenseAPI\bin\Debug\Hid.Net.dll
+Z:\DualSenseAPI\DualSenseAPI\bin\Debug\System.Reactive.dll
+Z:\DualSenseAPI\DualSenseAPI\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+Z:\DualSenseAPI\DualSenseAPI\bin\Debug\System.Threading.Tasks.Extensions.dll
+Z:\DualSenseAPI\DualSenseAPI\bin\Debug\Device.Net.xml
+Z:\DualSenseAPI\DualSenseAPI\bin\Debug\Hid.Net.xml
+Z:\DualSenseAPI\DualSenseAPI\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+Z:\DualSenseAPI\DualSenseAPI\bin\Debug\System.Threading.Tasks.Extensions.xml
+Z:\DualSenseAPI\DualSenseAPI\obj\Debug\DualSenseAPI.csproj.AssemblyReference.cache
+Z:\DualSenseAPI\DualSenseAPI\obj\Debug\DualSenseAPI.csproj.CoreCompileInputs.cache
+Z:\DualSenseAPI\DualSenseAPI\obj\Debug\DualSens.0E060F8F.Up2Date
+Z:\DualSenseAPI\DualSenseAPI\obj\Debug\DualSenseAPI.dll
+Z:\DualSenseAPI\DualSenseAPI\obj\Debug\DualSenseAPI.pdb
